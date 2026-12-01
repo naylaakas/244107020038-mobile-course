@@ -20,6 +20,8 @@ Seluruh pemeriksaan otomatis telah dijalankan pada folder `14-week-14-deployment
 | Unit & Widget Test | `flutter test` | ✅ 46/46 test lulus (termasuk `telemetry_service_test.dart`) |
 | Build AAB (CI) | `flutter build appbundle --release` | ✅ Artefak AAB dihasilkan di GitHub Actions CI |
 
+![Local Checks](../screenshots/local-checks.png)
+
 ---
 
 ## 2. Bukti Distribusi & Keterbatasan Layanan

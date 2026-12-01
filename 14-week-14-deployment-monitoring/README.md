@@ -45,6 +45,10 @@ Hasil pemeriksaan lokal terbaru:
 - `flutter analyze --fatal-infos` → **No issues found!** ✅
 - `flutter test` → **46/46 tests passed!** ✅
 
+### Screenshot – Pemeriksaan Lokal
+
+![Local Checks](screenshots/local-checks.png)
+
 ---
 
 ## 3. Distribusi Melalui Pengujian Internal
